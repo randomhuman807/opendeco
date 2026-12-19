@@ -1,0 +1,15 @@
+{
+  "geode": "v4.0.0",
+  "gd": {
+    "win": "2.2081"
+  },
+  "id": "opendeco.ai",
+  "name": "Open Deco",
+  "version": "v0.2.0",
+  "developer": "Open Deco",
+  "description": "An original AI-assisted decoration tool for the Geometry Dash editor.",
+  "tags": [
+    "editor",
+    "utility"
+  ]
+}
